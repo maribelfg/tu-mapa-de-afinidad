@@ -12,8 +12,8 @@ sin enviar nada sin tu OK.
 
 ## Qué no
 
-- Cambios que quiten las reglas de `AGENTS.md`: nada que no salga de las entrevistas, los números
-  contados en la tabla de citas, ningún nombre.
+- Cambios que quiten las reglas de `AGENTS.md`: nada que no salga de las entrevistas, cada número
+  con su lista de entrevistas, ningún nombre.
 - Datos reales en el ejemplo: ni entrevistas, ni empresas, ni personas de verdad.
 - Dependencias en los tests.
 

@@ -1,7 +1,7 @@
 {
   "name": "tus-entrevistas",
   "version": "0.1.0",
-  "description": "Tus entrevistas con usuarios, en datos: los temas agrupados, en cuántas entrevistas sale cada uno y sus citas, hecho por tu asistente.",
+  "description": "Tus entrevistas con usuarios, por temas: en cuántas entrevistas sale cada uno y sus citas, hecho por tu asistente.",
   "license": "MIT",
   "author": "Cardan School",
   "homepage": "https://github.com/CardanSchool/tus-entrevistas#readme",
