@@ -1,0 +1,14 @@
+{
+  "name": "tus-entrevistas",
+  "version": "0.1.0",
+  "description": "Tus entrevistas con usuarios, en datos: los temas agrupados, en cuántas entrevistas sale cada uno y sus citas, hecho por tu asistente.",
+  "license": "MIT",
+  "author": "Cardan School",
+  "homepage": "https://github.com/CardanSchool/tus-entrevistas#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/CardanSchool/tus-entrevistas.git" },
+  "keywords": ["user-interviews", "user-research", "product-discovery", "ai-agents", "agents-md", "claude-code", "no-dependencies"],
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" }
+}
