@@ -1,7 +1,7 @@
 # Proponer una mejora
 
-Tus entrevistas es de código abierto y se puede mejorar con un *pull request*. Si no lo has hecho nunca, pega en tu
-asistente «Quiero proponer una mejora a Tus entrevistas»: `AGENTS.md` le dice cómo prepararlo contigo, paso a paso,
+Tu mapa de afinidad es de código abierto y se puede mejorar con un *pull request*. Si no lo has hecho nunca, pega en tu
+asistente «Quiero proponer una mejora a Tu mapa de afinidad»: `AGENTS.md` le dice cómo prepararlo contigo, paso a paso,
 sin enviar nada sin tu OK.
 
 ## Qué se acepta

@@ -1,4 +1,4 @@
-# Tus entrevistas, por temas · App de reservas de pádel
+# Tu mapa de afinidad · App de reservas de pádel
 
 > **Ejemplo ficticio.** Sale de [`entrevistas.md`](entrevistas.md).
 
