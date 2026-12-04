@@ -1,33 +1,27 @@
-# Tus entrevistas, en datos · {proyecto}
+# Tus entrevistas, por temas · {proyecto}
 
 {fecha} · {número} entrevistas · {de dónde salen: fechas, cómo se eligió a la gente}
 
 ## En tres líneas
 
-{Los temas que más salen, con su «x de n», y lo que cambia según el perfil. Sin adjetivos.}
+{Los temas que más salen, cada uno en su frase («14 de 20 tienen problemas al pagar»). Sin adjetivos.}
 
 ## Los temas
 
-| Tema | Entrevistas | % | Menciones | Tipo |
-|---|---|---|---|---|
-| {tema} | {x de n} | {%} | {número de citas} | {dolor, necesidad, petición o elogio} |
-
-«Entrevistas» cuenta en cuántas sale el tema, aunque salga varias veces en la misma. «Menciones» cuenta todas las
-citas. Un tema necesita al menos dos entrevistas; lo que sale en una sola va a «Casos aislados».
-
-## Por perfil
-
-| Tema | {perfil} | {perfil} |
+| Lo que pasa | En qué entrevistas | Tipo |
 |---|---|---|
-| {tema} | {x de n del perfil} | {x de n del perfil} |
+| {x de n} {qué les pasa} | {E1, E3…} | {dolor, necesidad, petición o elogio} |
+
+El número cuenta en cuántas entrevistas sale el tema, aunque salga varias veces en la misma. Un tema necesita al
+menos dos entrevistas; lo que sale en una sola va a «Casos aislados».
 
 ## Cada tema, con sus citas
 
-### {Tema} · {x de n}
+### {x de n} {qué les pasa}
 
 {Qué tienen en común las citas, en una frase.}
 
-- «{cita}» ({entrevista})
+- «{cita}» ({una cita por cada entrevista de la lista, en su orden})
 
 ## Casos aislados
 
@@ -35,5 +29,4 @@ citas. Un tema necesita al menos dos entrevistas; lo que sale en una sola va a �
 
 ## Hasta dónde llegan estos datos
 
-{Cuántas entrevistas son, cómo se eligió a la gente y qué no se puede decir con ellas. Con menos de 10 entrevistas,
-los porcentajes son orientativos: lo que cuenta es el «x de n».}
+{Cuántas entrevistas son, cómo se eligió a la gente y qué no se puede decir con ellas.}
