@@ -1,4 +1,4 @@
-# Tus entrevistas, por temas · {proyecto}
+# Tu mapa de afinidad · {proyecto}
 
 {fecha} · {número} entrevistas · {de dónde salen: fechas, cómo se eligió a la gente}
 

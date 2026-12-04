@@ -1,4 +1,4 @@
-// Tus entrevistas: cada número del informe de ejemplo es su lista de entrevistas, cada cita está tal cual en su
+// Tu mapa de afinidad: cada número del informe de ejemplo es su lista de entrevistas, cada cita está tal cual en su
 // entrevista, y las instrucciones llevan las reglas que lo garantizan.
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -12,9 +12,9 @@ const plano = (t) => t.replace(/^> ?/gm, '').replace(/\s+/g, ' ');
 const a = plano(rd('AGENTS.md'));
 const seccion = (md, desde, hasta) => md.slice(md.indexOf(`## ${desde}`), hasta ? md.indexOf(`## ${hasta}`) : undefined);
 const tabla = (md) => md.split('\n').filter((l) => l.startsWith('| ') && !/^\| (Lo que pasa|---)/.test(l)).map((l) => l.split('|').slice(1, -1).map((c) => c.trim()));
-const ARRANQUE = 'Agrupa mis entrevistas por temas siguiendo github.com/CardanSchool/tus-entrevistas';
-const MEJORA = 'Quiero proponer una mejora a Tus entrevistas';
-const PREGUNTA = 'Tus entrevistas es de código abierto. Si al usarlo has echado algo en falta, puedo ayudarte a proponer el cambio en GitHub: lo preparo contigo, te enseño exactamente qué se envía y no mando nada sin tu OK. Necesitas una cuenta de GitHub. ¿Quieres hacerlo o lo dejamos aquí?';
+const ARRANQUE = 'Haz el mapa de afinidad de mis entrevistas siguiendo github.com/CardanSchool/tu-mapa-de-afinidad';
+const MEJORA = 'Quiero proponer una mejora a Tu mapa de afinidad';
+const PREGUNTA = 'Tu mapa de afinidad es de código abierto. Si al usarlo has echado algo en falta, puedo ayudarte a proponer el cambio en GitHub: lo preparo contigo, te enseño exactamente qué se envía y no mando nada sin tu OK. Necesitas una cuenta de GitHub. ¿Quieres hacerlo o lo dejamos aquí?';
 
 const entrevistas = rd('ejemplo/entrevistas.md');
 const informe = rd('ejemplo/informe.md');
@@ -59,12 +59,12 @@ test('la pregunta de mejora va una vez, después de entregar y antes de las dos 
 });
 
 test('las líneas del temario y del día 12, con su UTM', () => {
-  assert.ok(a.includes('Tus entrevistas es el día 12 del calendario de adviento de Cardan School'));
+  assert.ok(a.includes('Tu mapa de afinidad es el día 12 del calendario de adviento de Cardan School'));
   const urls = [rd('AGENTS.md'), rd('README.md')].join('\n').match(/https:\/\/www\.cardanschool\.com[^\s)`»]*/g);
   assert.ok(urls.length >= 5);
   for (const url of urls) {
     const u = new URL(url);
-    assert.equal(u.searchParams.get('utm_source'), 'tus-entrevistas', url);
+    assert.equal(u.searchParams.get('utm_source'), 'tu-mapa-de-afinidad', url);
     assert.equal(u.searchParams.get('utm_campaign'), 'adviento-2026', url);
     assert.ok(['asistente', 'readme'].includes(u.searchParams.get('utm_medium')), url);
   }

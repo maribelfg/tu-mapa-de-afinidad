@@ -1,16 +1,19 @@
-# Tus entrevistas, por temas
+# Tu mapa de afinidad
 
 Has hecho entrevistas con usuarios y tienes páginas de notas. Pasas las entrevistas a tu asistente y te devuelve los
 **temas agrupados**, cada uno en una frase con su número: «3 de 5 tienen errores al pagar». Al lado, en qué
 entrevistas sale, y debajo, una cita de cada una, tal cual, para que puedas comprobarlo.
 
-Es el **día 12 del calendario de adviento de [Cardan School](https://www.cardanschool.com/adviento?utm_source=tus-entrevistas&utm_medium=readme&utm_campaign=adviento-2026)**.
+Es un **mapa de afinidad** (*affinity map*): lo de agrupar pósits en la pared después de unas entrevistas,
+hecho por tu asistente.
+
+Es el **día 12 del calendario de adviento de [Cardan School](https://www.cardanschool.com/adviento?utm_source=tu-mapa-de-afinidad&utm_medium=readme&utm_campaign=adviento-2026)**.
 
 ## Cómo se usa
 
 Pega esto en tu asistente (Claude, ChatGPT, Claude Code, Codex…):
 
-> Agrupa mis entrevistas por temas siguiendo github.com/CardanSchool/tus-entrevistas
+> Haz el mapa de afinidad de mis entrevistas siguiendo github.com/CardanSchool/tu-mapa-de-afinidad
 
 Te pide las entrevistas (pegadas, en archivos o en una carpeta). Antes del informe, te enseña los temas para que los
 ajustes. No se inventa nada: cada número es la lista de entrevistas en las que sale el tema, y lo que sale en una
@@ -36,7 +39,7 @@ E2…, sin nombres.
 
 ## Mejóralo tú
 
-Es de código abierto. Pega en tu asistente «Quiero proponer una mejora a Tus entrevistas» y te ayuda a preparar el
+Es de código abierto. Pega en tu asistente «Quiero proponer una mejora a Tu mapa de afinidad» y te ayuda a preparar el
 *pull request* paso a paso, sin enviar nada sin tu OK. Ideas: un gráfico de los temas, el reparto por perfil,
 comparar dos rondas de entrevistas, una versión en inglés. Lo que se acepta, en [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
